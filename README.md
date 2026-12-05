@@ -1,1 +1,1 @@
-# automation-practice
+print("Hello Automation")
